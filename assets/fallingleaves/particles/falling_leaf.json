@@ -1,0 +1,17 @@
+{
+  "textures": [
+    "fallingleaves:falling_leaf_1",
+    "fallingleaves:falling_leaf_2",
+    "fallingleaves:falling_leaf_3",
+    "fallingleaves:falling_leaf_4",
+    "fallingleaves:falling_leaf_5"
+  ],
+  "horizon:behaviour": {
+    "velocity": [0.0, 0.0, 0.0],
+    "animation": "loop",
+    "frame_ticks": 10,
+    "gravity": 0.0,
+    "lifetime": 200,
+    "size": [0.1, 0.1]
+  }
+}

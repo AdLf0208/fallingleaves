@@ -1,0 +1,16 @@
+id = "fallingleaves"
+name = "Falling Leaves"
+version = "0.1.0"
+description = """A port of Falling Leaves 1.17.1 (Fourmisain/fallingleaves, MIT), slice 1: client-side falling-leaf particles shed by leaf blocks. Leaf blocks picked by the client's ambient display tick, decaying leaves (distance 7, not persistent) and player-broken leaves spawn regular or conifer falling-leaf particles that drift down, sway and fade over 200 ticks. Per-block spawn chances follow upstream defaults (regular leaves 0.01 per pick, spruce conifer 0, jungle 0; player-placed persistent leaves never spawn). Readout command: /fallingleaves spawned. Not yet ported: snow particles, cherry petal rate, the wind system, seasons, the config file and GUI, texture-average leaf tinting, and the exact free-space-below collision check (approximated with the block below's collision)."""
+authors = ["RandomMcSomethin", "Fourmisain", "AdLf0208"]
+license = "MIT"
+homepage = "https://github.com/Fourmisain/fallingleaves"
+issues = "https://github.com/Fourmisain/fallingleaves/issues"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
