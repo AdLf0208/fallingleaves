@@ -1,0 +1,10 @@
+{
+  "fallingleaves.config.enabled": "Falling Leaves Enabled",
+  "fallingleaves.config.leaf_spawn_rate": "Leaf Spawn Rate",
+  "fallingleaves.config.conifer_leaf_spawn_rate": "Conifer Leaf Spawn Rate",
+  "fallingleaves.config.snowflake_spawn_rate": "Snowflake Spawn Rate",
+  "fallingleaves.config.drop_from_player_placed_blocks": "Drop from Player-Placed Blocks",
+  "fallingleaves.config.leaves_on_block_hit": "Leaves on Block Hit",
+  "fallingleaves.config.minimum_free_space_below": "Minimum Free Space Below",
+  "fallingleaves.config.max_decay_leaves": "Max Decay Leaves"
+}

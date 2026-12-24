@@ -1,9 +1,9 @@
 [package]
 name = "fallingleaves"
-version = "0.1.0"
+version = "0.22.3"
 edition = "2024"
 license = "MIT"
-description = "Port of Falling Leaves 1.17.1 (MIT) to Horizon 26.3 at pin 7ec3f5b: client falling-leaf particles from leaf blocks, slice 1."
+description = "Port of Falling Leaves 1.17.1 (MIT) to Horizon 26.4.1 at pin ee172b7: client falling-leaf and snowflake particles from leaf blocks, slices 1-20 (config file, native settings, the starting spawn radius, leafSpawners, the wind system, texture-average leaf tinting, the leaf-size jitter, the particle-motion window, the conifer-kind spawn readout, the per-kind frame count, the per-particle wind coefficient, the per-block leafSettings overrides, the decaying-leaf spawn factor, the decay snow burst, the decay leaf burst, the break leaf burst on the client with its tinted colour, and the hit snow burst on the client)."
 publish = false
 
 [dependencies]

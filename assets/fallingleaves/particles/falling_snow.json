@@ -1,0 +1,13 @@
+{
+  "textures": [
+    "fallingleaves:falling_snow"
+  ],
+  "horizon:behaviour": {
+    "velocity": [0.0, 0.0, 0.0],
+    "animation": "loop",
+    "frame_ticks": 10,
+    "gravity": 0.0,
+    "lifetime": 200,
+    "size": [0.1, 0.1]
+  }
+}
